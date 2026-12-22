@@ -1,7 +1,7 @@
 {
   "schema": "tenko.public-plugin/v1",
   "id": "tenko.panel.messages",
-  "tag": "v0.3.2",
+  "tag": "v0.4.0",
   "files": [
     {
       "path": ".gitattributes",
@@ -15,23 +15,23 @@
     },
     {
       "path": "Cargo.lock",
-      "bytes": 8581,
-      "sha256": "6849bd21ca99533a870629e33b5a43d767c88c9db52039d532771c8cfbebf410"
+      "bytes": 8596,
+      "sha256": "98f71d3d3c91daca61878279240cc70c853ec13059cd258131ff1f4db77e606a"
     },
     {
       "path": "Cargo.toml",
-      "bytes": 210,
-      "sha256": "915641c6fe950af6c7b503f9797963cd8282f8c69956257f4d6cb6b6e9f64ec2"
+      "bytes": 227,
+      "sha256": "f6c146f8dc03c1652a3eb43e2f14edc6f6026d74f091063d9a268b93174984be"
     },
     {
       "path": "README.md",
-      "bytes": 2234,
-      "sha256": "851e25065174bf19a1f163ca4d9955274efc9205530ab0468d492a4b6e5da099"
+      "bytes": 2676,
+      "sha256": "f206fe813f3d256e37797ebe534caf2815e610d156d363a62e0d90e9bd913836"
     },
     {
       "path": "manifest.json",
-      "bytes": 1944,
-      "sha256": "0128bb5cacde744cc380be5c7e9ae8b333945a7e7a695f983f6b9cd99950f7f1"
+      "bytes": 2444,
+      "sha256": "76f679a6365f4e523145f47bf34d4ddf4d844492eca665b245b467023d4e3f46"
     },
     {
       "path": "sdk/Cargo.toml",
@@ -45,8 +45,13 @@
     },
     {
       "path": "src/lib.rs",
-      "bytes": 18868,
-      "sha256": "187e12aa7d627fc54facbba2ff50feae49a7b90daaa2938e638abfce35cd5e16"
+      "bytes": 15169,
+      "sha256": "5aa3d27145abd2829f49183f1c3ca6cacf0a530479387be26348fe4d608d5091"
+    },
+    {
+      "path": "src/sharing.rs",
+      "bytes": 9565,
+      "sha256": "2b7fe0bb35035c631a56f0f198ab62844939a6ca5a288c54d805f2b8753da97e"
     },
     {
       "path": "wit/public-services-v1.wit",
@@ -61,14 +66,14 @@
   ],
   "assets": [
     {
-      "path": "200d6ed76ac46533a7e5e8d89b469b9fd3f14132baaafbe6f1f69c3b5f1d921b.json",
-      "bytes": 36041,
-      "sha256": "200d6ed76ac46533a7e5e8d89b469b9fd3f14132baaafbe6f1f69c3b5f1d921b"
+      "path": "a050418904dd8d6adabb544f9b6a4aae52916307591faaa98d37b7bee0a17b07.json",
+      "bytes": 42999,
+      "sha256": "a050418904dd8d6adabb544f9b6a4aae52916307591faaa98d37b7bee0a17b07"
     },
     {
-      "path": "tenko.panel.messages-0.3.2.tar.gz",
-      "bytes": 62911,
-      "sha256": "bbcf7b5f5b286d7c9199e08311ba804d82b04b138c3039a4d639f148b26e5241"
+      "path": "tenko.panel.messages-0.4.0.tar.gz",
+      "bytes": 79678,
+      "sha256": "7c54a21bb43af4b5cf8b968408a20237a80a736e1d4ee04041c1d870bf7ffca4"
     }
   ]
 }

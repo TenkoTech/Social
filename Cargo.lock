@@ -189,8 +189,9 @@ dependencies = [
 
 [[package]]
 name = "tenko-layout-messages"
-version = "0.3.0"
+version = "0.4.0"
 dependencies = [
+ "serde_json",
  "tenko-layout-sdk",
 ]
 

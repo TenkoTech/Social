@@ -1,8 +1,8 @@
 {
   "id": "tenko.panel.messages",
-  "name": "Social navigation",
-  "version": "0.3.2",
-  "description": "Arrange the Social panel. Choose whether Friends or Groups & history leads the sidebar and opens a new panel, whether friends are listed online first, the details under each friend and the buttons beside them, how conversations are ordered and what each row shows, whether messages show their author and time, which of Leave and Archive the open conversation offers and how they look, and whether the account card shows. Tenko keeps every friend, conversation and message and runs every action.",
+  "name": "Social",
+  "version": "0.4.0",
+  "description": "Arrange Friends, Messages and Sharing in Social. Choose how to show conversations and files shared by you or with you. Tenko controls messaging, access and confirmations.",
   "runtime": "wasm",
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
@@ -10,12 +10,13 @@
   "contributes": {
     "panelLayout": {
       "widget": "tools",
-      "surface": "messages"
+      "surface": "messages",
+      "companion": "shares"
     },
     "widgets": [
       {
         "id": "tools",
-        "label": "Social navigation",
+        "label": "Social",
         "icon": "layout",
         "menus": [
           "panel"
@@ -30,7 +31,7 @@
         {
           "id": "layout",
           "type": "select",
-          "label": "Layout",
+          "label": "Social layout",
           "default": "contacts",
           "options": [
             {
@@ -45,24 +46,54 @@
               "value": "size",
               "label": "List size"
             }
-          ]
+          ],
+          "group": "Friends and messages"
+        },
+        {
+          "id": "sharing-layout",
+          "type": "select",
+          "label": "Sharing layout",
+          "default": "overview",
+          "options": [
+            {
+              "value": "overview",
+              "label": "My shares and availability"
+            },
+            {
+              "value": "permissions",
+              "label": "Received files and permissions"
+            },
+            {
+              "value": "folders",
+              "label": "My shared folders"
+            }
+          ],
+          "group": "Sharing"
         }
       ]
     },
     "orchestration": {
       "intent": "social",
-      "description": "Find friends, groups and previous conversations in the Social panel.",
+      "description": "Open Social to find friends, conversations, shared files and folders or review who has access.",
       "keywords": [
         "social",
         "friends",
         "chat groups",
         "group messages",
         "friends online",
-        "social messages"
+        "social messages",
+        "sharing",
+        "my shares",
+        "shared with me",
+        "shared files",
+        "share access",
+        "people with access"
       ],
       "domains": [
         "navigation",
-        "history"
+        "history",
+        "vault",
+        "owners"
       ]
     }
   }

@@ -1,17 +1,23 @@
-# tenko.panel.messages
+# Social
 
-This is the editable Tenko interface for version 0.3.2. The release version comes from manifest.json.
+Arrange Friends, Messages and Sharing together in Social.
+
+Edit `src/lib.rs` for friends and conversations and `src/sharing.rs` for the sharing list. The two layouts have independent preferences in one build. Tenko supplies the data and handles messages, access checks and confirmations.
+
+Open **Settings → Core Plugins → Communication and sharing → Social** in a matching desktop build. Older builds can still show the separate packages.
+
+This is the editable Tenko interface for version 0.4.0. The release version comes from manifest.json.
 Tenko supplies the shared services and enforces each permission.
 
 ## Use this release
 
-Download tenko.panel.messages-0.3.2.tar.gz from Releases. Leave it compressed.
-In Tenko open Settings → Plugins → Install from download → Choose file. Review the plugin ID, version and access before confirming.
+Download tenko.panel.messages-0.4.0.tar.gz from Releases. Leave it compressed.
+In Tenko open Settings → Core Plugins → Install from download → Choose file. Review the plugin ID, version and access before confirming.
 If you already have the plugin, use its version controls in Settings. Keep your existing folder intact.
 
 ## Make a personal build
 
-1. In Settings → Plugins, open Manage → Source & builds for this version. Choose Download source or Create editable copy.
+1. In Settings → Core Plugins, open Manage → Source & builds for this version. Choose Download source or Create editable copy.
 2. Choose Open source folder. Edit there, or apply your changes from this tag to the matching guest files. Preserve the personal ID, project files and manifest identity Tenko created.
 3. Select Build & reload, review access and choose the personal copy. You can switch back to the original while keeping your files.
 4. To use Cartographer, choose Customize with Cartographer on the plugin card and review the proposed changes before building.
