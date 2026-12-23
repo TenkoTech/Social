@@ -1,9 +1,23 @@
 {
   "id": "tenko.panel.messages",
   "name": "Social",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Arrange Friends, Messages and Sharing in Social. Choose how to show conversations and files shared by you or with you. Tenko controls messaging, access and confirmations.",
   "runtime": "wasm",
+  "activation": {
+    "commands": [
+      "tools.open"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings",
+      "vault"
+    ],
+    "optional": [
+      "sync"
+    ]
+  },
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
   "capabilities": {},

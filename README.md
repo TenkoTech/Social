@@ -6,12 +6,12 @@ Edit `src/lib.rs` for friends and conversations and `src/sharing.rs` for the sha
 
 Open **Settings → Core Plugins → Communication and sharing → Social** in a matching desktop build. Older builds can still show the separate packages.
 
-This is the editable Tenko interface for version 0.4.0. The release version comes from manifest.json.
+This is the editable Tenko interface for version 0.4.1. The release version comes from manifest.json.
 Tenko supplies the shared services and enforces each permission.
 
 ## Use this release
 
-Download tenko.panel.messages-0.4.0.tar.gz from Releases. Leave it compressed.
+Download tenko.panel.messages-0.4.1.tar.gz from Releases. Leave it compressed.
 In Tenko open Settings → Core Plugins → Install from download → Choose file. Review the plugin ID, version and access before confirming.
 If you already have the plugin, use its version controls in Settings. Keep your existing folder intact.
 
